@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [TECHOUS/DSKaKhel](https://github.com/TECHOUS/DSKaKhel). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # DSKaKhel
 
 Learning Data Structures is a like of Khel (Game), for getting good at this Khel, learn new data structures via contributing to this repository.
